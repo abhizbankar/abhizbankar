@@ -1,6 +1,6 @@
 ## Hi, I'm Abhinav 👋
 
-Freelance full stack developer in Pune, working with clients anywhere. I build websites, web apps, workflow automation and AI agents. My day job is building web platforms; the rest of the time I freelance.
+Freelance full stack developer in Pune, working with clients anywhere. I build websites, web apps, workflow automation and AI agents. Recent work: a production helpdesk for 30 staff, a wedding-planning app (React Native and Next.js) and a drawing-measurement tool for engineers (Python, FastAPI).
 
 📍 Pune, India  ·  🌐 [abhizbankar.com](https://abhizbankar.com/)  ·  💼 [LinkedIn](https://linkedin.com/in/abhinav-bankar)  ·  ✉️ [hello@abhizbankar.com](mailto:hello@abhizbankar.com)
 
